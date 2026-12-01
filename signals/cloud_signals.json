@@ -1,26 +1,26 @@
 {
   "date": "20261201",
-  "generated_at": "2026-12-01 11:33:16",
+  "generated_at": "2026-12-01 13:32:33",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "normal",
-    "pullback": true,
+    "pullback": false,
     "rebound": false,
-    "hsi": 0.31,
-    "hstech": -0.69,
-    "hsi_pull": -0.23,
-    "hstech_pull": -1.12,
+    "hsi": 0.53,
+    "hstech": -0.43,
+    "hsi_pull": -0.01,
+    "hstech_pull": -0.85,
     "pull_low": null,
-    "tag": "回落段",
+    "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 65,
-    "signal_count": 65
+    "total": 69,
+    "signal_count": 69
   },
   "lowup_count": 0,
-  "signal_count": 65,
+  "signal_count": 69,
   "lowup": [],
   "signals": [
     {
@@ -812,7 +812,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -848,7 +848,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1065,6 +1065,78 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh513500",
+      "code6": "513500",
+      "name": "",
+      "kind": "美股",
+      "time": "13:22",
+      "trig": 2.557,
+      "entry": 2.557,
+      "target": 2.565,
+      "stop": 2.551,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sz159941",
+      "code6": "159941",
+      "name": "",
+      "kind": "美股",
+      "time": "13:22",
+      "trig": 1.6,
+      "entry": 1.6,
+      "target": 1.605,
+      "stop": 1.596,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sh513920",
+      "code6": "513920",
+      "name": "港股通央企红利ETF华安",
+      "kind": "下午",
+      "time": "13:19",
+      "trig": 1.548,
+      "entry": 1.548,
+      "target": 1.551,
+      "stop": 1.544,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sh513750",
+      "code6": "513750",
+      "name": "港股通非银ETF广发",
+      "kind": "反转",
+      "time": "13:07",
+      "trig": 1.379,
+      "entry": 1.379,
+      "target": 1.387,
+      "stop": 1.373,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
       "source": "live"
     },
     {
