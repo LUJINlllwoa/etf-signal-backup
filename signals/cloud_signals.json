@@ -1,26 +1,26 @@
 {
   "date": "20261201",
-  "generated_at": "2026-12-01 13:32:33",
+  "generated_at": "2026-12-01 14:33:16",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "normal",
-    "pullback": false,
+    "pullback": true,
     "rebound": false,
-    "hsi": 0.53,
-    "hstech": -0.43,
-    "hsi_pull": -0.01,
-    "hstech_pull": -0.85,
+    "hsi": 0.5,
+    "hstech": -0.69,
+    "hsi_pull": -0.12,
+    "hstech_pull": -1.12,
     "pull_low": null,
-    "tag": "正常",
+    "tag": "回落段",
     "stale": false
   },
   "summary": {
-    "total": 69,
-    "signal_count": 69
+    "total": 73,
+    "signal_count": 73
   },
   "lowup_count": 0,
-  "signal_count": 69,
+  "signal_count": 73,
   "lowup": [],
   "signals": [
     {
@@ -164,7 +164,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -884,7 +884,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1082,7 +1082,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1100,7 +1100,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1118,7 +1118,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1137,6 +1137,78 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sz159980",
+      "code6": "159980",
+      "name": "",
+      "kind": "下午",
+      "time": "13:32",
+      "trig": 1.882,
+      "entry": 1.882,
+      "target": 1.886,
+      "stop": 1.877,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159632",
+      "code6": "159632",
+      "name": "",
+      "kind": "美股",
+      "time": "13:36",
+      "trig": 2.405,
+      "entry": 2.405,
+      "target": 2.412,
+      "stop": 2.399,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159529",
+      "code6": "159529",
+      "name": "",
+      "kind": "美股",
+      "time": "13:42",
+      "trig": 1.366,
+      "entry": 1.366,
+      "target": 1.37,
+      "stop": 1.363,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sh513110",
+      "code6": "513110",
+      "name": "",
+      "kind": "美股",
+      "time": "14:20",
+      "trig": 2.394,
+      "entry": 2.394,
+      "target": 2.401,
+      "stop": 2.388,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
       "source": "live"
     },
     {
