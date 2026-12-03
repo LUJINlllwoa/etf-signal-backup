@@ -1,26 +1,26 @@
 {
   "date": "20261203",
-  "generated_at": "2026-12-03 11:39:18",
+  "generated_at": "2026-12-03 13:32:53",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "weak",
     "pullback": true,
     "rebound": false,
-    "hsi": -1.01,
-    "hstech": -1.1,
-    "hsi_pull": -1.1,
-    "hstech_pull": -1.4,
+    "hsi": -1.08,
+    "hstech": -1.42,
+    "hsi_pull": -1.16,
+    "hstech_pull": -1.72,
     "pull_low": null,
     "tag": "弱市",
     "stale": false
   },
   "summary": {
-    "total": 37,
-    "signal_count": 37
+    "total": 38,
+    "signal_count": 38
   },
   "lowup_count": 0,
-  "signal_count": 37,
+  "signal_count": 38,
   "lowup": [],
   "signals": [
     {
@@ -254,7 +254,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -488,7 +488,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -506,7 +506,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -524,7 +524,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -560,7 +560,25 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
+      "source": "live"
+    },
+    {
+      "code": "sh520510",
+      "code6": "520510",
+      "name": "港股通医疗ETF华夏",
+      "kind": "反转",
+      "time": "11:19",
+      "trig": 0.877,
+      "entry": 0.877,
+      "target": 0.882,
+      "stop": 0.873,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
       "source": "live"
     },
     {
