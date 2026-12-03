@@ -1,26 +1,26 @@
 {
   "date": "20261203",
-  "generated_at": "2026-12-03 10:45:29",
+  "generated_at": "2026-12-03 11:39:18",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "weak",
     "pullback": true,
     "rebound": false,
-    "hsi": -0.8,
-    "hstech": -1.01,
-    "hsi_pull": -0.88,
-    "hstech_pull": -1.31,
+    "hsi": -1.01,
+    "hstech": -1.1,
+    "hsi_pull": -1.1,
+    "hstech_pull": -1.4,
     "pull_low": null,
     "tag": "弱市",
     "stale": false
   },
   "summary": {
-    "total": 36,
-    "signal_count": 36
+    "total": 37,
+    "signal_count": 37
   },
   "lowup_count": 0,
-  "signal_count": 36,
+  "signal_count": 37,
   "lowup": [],
   "signals": [
     {
@@ -543,6 +543,24 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh513110",
+      "code6": "513110",
+      "name": "",
+      "kind": "美股",
+      "time": "11:07",
+      "trig": 2.418,
+      "entry": 2.418,
+      "target": 2.425,
+      "stop": 2.412,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
       "source": "live"
     },
     {
