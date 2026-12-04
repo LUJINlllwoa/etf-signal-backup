@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复制代码</title>
+<style>
+  :root{ --blue:#2563EB; --ink:#1A1B1C; --gray:#6B7280; --bg:#F4F3EE; }
+  *{ box-sizing:border-box; }
+  body{ font-family:-apple-system,"PingFang SC",sans-serif; margin:0; padding:40px 24px;
+        background:var(--bg); color:var(--ink); text-align:center; }
+  .code{ font-size:40px; font-weight:700; letter-spacing:2px; color:var(--blue); margin:18px 0; }
+  .btn{ display:inline-block; background:var(--blue); color:#fff; border:none; border-radius:14px;
+        padding:18px 36px; font-size:20px; margin-top:26px; }
+  .btn.copied{ background:#059669; }
+  .tip{ color:var(--gray); font-size:16px; margin-top:18px; }
+</style>
+</head>
+<body>
+  <div>ETF 代码</div>
+  <div class="code" id="code">------</div>
+  <button class="btn" id="btn" onclick="doCopy()">点此复制代码</button>
+  <div class="tip" id="tip">复制后可直接到行情软件搜索粘贴</div>
+  <script>
+    function qs(k){ var m=location.search.match(new RegExp('[?&]'+k+'=([^&]*)')); return m?decodeURIComponent(m[1]):''; }
+    var code = (qs('code')||'').replace(/[^0-9A-Za-z]/g,'');
+    document.getElementById('code').textContent = code || '------';
+    var btn=document.getElementById('btn'), tip=document.getElementById('tip');
+
+    function copyText(t){
+      if(navigator.clipboard && window.isSecureContext){
+        return navigator.clipboard.writeText(t);
+      }
+      return new Promise(function(res){
+        var ta=document.createElement('textarea');
+        ta.value=t; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.focus(); ta.select();
+        try{ res(document.execCommand('copy')); }catch(e){ res(false); }
+        document.body.removeChild(ta);
+      });
+    }
+    function mark(ok){
+      if(ok){ btn.classList.add('copied'); btn.textContent='已复制 ✓'; tip.textContent='代码已在剪贴板，去粘贴即可'; }
+      else{ tip.textContent='自动复制被拦截，请点上面按钮复制'; }
+    }
+    function doCopy(){
+      if(!code){ tip.textContent='未取到代码'; return; }
+      Promise.resolve(copyText(code)).then(mark).catch(function(){ mark(false); });
+    }
+    // 打开页面后尝试自动复制；被拦截则保留按钮兜底
+    if(code){ setTimeout(doCopy, 200); }
+  </script>
+</body>
+</html>
