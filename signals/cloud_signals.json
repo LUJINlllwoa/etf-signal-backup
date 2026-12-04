@@ -1,26 +1,26 @@
 {
   "date": "20261204",
-  "generated_at": "2026-12-04 13:32:34",
+  "generated_at": "2026-12-04 14:33:39",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "weak",
     "pullback": true,
     "rebound": false,
-    "hsi": -0.71,
-    "hstech": -1.72,
-    "hsi_pull": -1.27,
-    "hstech_pull": -3.75,
+    "hsi": -0.81,
+    "hstech": -1.91,
+    "hsi_pull": -1.38,
+    "hstech_pull": -3.93,
     "pull_low": null,
     "tag": "弱市",
     "stale": false
   },
   "summary": {
-    "total": 102,
-    "signal_count": 102
+    "total": 103,
+    "signal_count": 103
   },
   "lowup_count": 0,
-  "signal_count": 102,
+  "signal_count": 103,
   "lowup": [],
   "signals": [
     {
@@ -1190,7 +1190,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1281,6 +1281,24 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159567",
+      "code6": "159567",
+      "name": "港股创新药ETF银华",
+      "kind": "反转",
+      "time": "13:23",
+      "trig": 0.659,
+      "entry": 0.659,
+      "target": 0.663,
+      "stop": 0.656,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
       "source": "live"
     },
     {
