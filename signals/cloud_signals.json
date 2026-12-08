@@ -1,27 +1,27 @@
 {
   "date": "20261208",
-  "generated_at": "2026-12-08 13:32:38",
+  "generated_at": "2026-12-08 14:36:31",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "normal",
-    "pullback": true,
+    "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.54,
-    "hstech": 0.29,
-    "hsi_pull": -0.37,
-    "hstech_pull": -1.2,
+    "hsi": 0.82,
+    "hstech": 1.02,
+    "hsi_pull": -0.09,
+    "hstech_pull": -0.48,
     "pull_low": null,
-    "tag": "回落段",
+    "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 94,
-    "signal_count": 94
+    "total": 97,
+    "signal_count": 97
   },
   "lowup_count": 0,
-  "signal_count": 94,
+  "signal_count": 97,
   "lowup": [],
   "signals": [
     {
@@ -309,7 +309,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1389,7 +1389,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1480,6 +1480,60 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh520920",
+      "code6": "520920",
+      "name": "恒生科技ETF天弘",
+      "kind": "反转",
+      "time": "13:41",
+      "trig": 0.515,
+      "entry": 0.515,
+      "target": 0.518,
+      "stop": 0.513,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sh520880",
+      "code6": "520880",
+      "name": "港股通创新药ETF华宝",
+      "kind": "二次探底",
+      "time": "14:08",
+      "trig": 0.427,
+      "entry": 0.427,
+      "target": 0.43,
+      "stop": 0.425,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159196",
+      "code6": "159196",
+      "name": "港股通信息技术ETF易方达",
+      "kind": "二次探底",
+      "time": "14:12",
+      "trig": 0.897,
+      "entry": 0.897,
+      "target": 0.903,
+      "stop": 0.893,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
       "source": "live"
     },
     {
