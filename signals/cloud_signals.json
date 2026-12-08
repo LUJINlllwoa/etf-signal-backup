@@ -1,6 +1,6 @@
 {
   "date": "20261208",
-  "generated_at": "2026-12-08 14:36:31",
+  "generated_at": "2026-12-08 15:35:41",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,10 +8,10 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.82,
-    "hstech": 1.02,
-    "hsi_pull": -0.09,
-    "hstech_pull": -0.48,
+    "hsi": 0.76,
+    "hstech": 0.94,
+    "hsi_pull": -0.15,
+    "hstech_pull": -0.57,
     "pull_low": null,
     "tag": "正常",
     "stale": false
@@ -1497,7 +1497,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -1533,7 +1533,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
