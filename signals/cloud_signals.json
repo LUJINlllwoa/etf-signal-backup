@@ -1,6 +1,6 @@
 {
   "date": "20261209",
-  "generated_at": "2026-12-09 14:33:05",
+  "generated_at": "2026-12-09 15:33:37",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,10 +8,10 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": -0.02,
-    "hstech": 0.22,
-    "hsi_pull": -0.21,
-    "hstech_pull": -0.55,
+    "hsi": -0.1,
+    "hstech": 0.04,
+    "hsi_pull": -0.3,
+    "hstech_pull": -0.73,
     "pull_low": null,
     "tag": "正常",
     "stale": false
@@ -111,7 +111,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -147,7 +147,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -957,7 +957,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -975,7 +975,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -993,7 +993,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1083,7 +1083,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -1119,7 +1119,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -1389,7 +1389,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -1443,7 +1443,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
