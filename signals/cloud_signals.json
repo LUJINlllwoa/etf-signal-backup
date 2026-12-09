@@ -1,27 +1,27 @@
 {
   "date": "20261209",
-  "generated_at": "2026-12-09 11:32:37",
+  "generated_at": "2026-12-09 13:33:13",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "normal",
-    "pullback": true,
+    "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": -0.34,
-    "hstech": -0.45,
-    "hsi_pull": -0.53,
-    "hstech_pull": -1.21,
+    "hsi": -0.17,
+    "hstech": -0.05,
+    "hsi_pull": -0.37,
+    "hstech_pull": -0.81,
     "pull_low": null,
-    "tag": "回落段",
+    "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 111,
-    "signal_count": 111
+    "total": 116,
+    "signal_count": 116
   },
   "lowup_count": 0,
-  "signal_count": 111,
+  "signal_count": 116,
   "lowup": [],
   "signals": [
     {
@@ -1065,7 +1065,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1137,7 +1137,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1191,7 +1191,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1263,7 +1263,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1281,7 +1281,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -1318,6 +1318,96 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159567",
+      "code6": "159567",
+      "name": "港股创新药ETF银华",
+      "kind": "下午",
+      "time": "13:05",
+      "trig": 0.667,
+      "entry": 0.667,
+      "target": 0.668,
+      "stop": 0.665,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "reached",
+      "source": "live"
+    },
+    {
+      "code": "sh513160",
+      "code6": "513160",
+      "name": "港股科技ETF银华",
+      "kind": "反转",
+      "time": "13:09",
+      "trig": 0.72,
+      "entry": 0.72,
+      "target": 0.724,
+      "stop": 0.717,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "reached",
+      "source": "live"
+    },
+    {
+      "code": "sh513290",
+      "code6": "513290",
+      "name": "",
+      "kind": "美股",
+      "time": "13:12",
+      "trig": 2.021,
+      "entry": 2.021,
+      "target": 2.027,
+      "stop": 2.016,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh513950",
+      "code6": "513950",
+      "name": "恒生红利ETF富国",
+      "kind": "反转",
+      "time": "13:22",
+      "trig": 1.181,
+      "entry": 1.181,
+      "target": 1.188,
+      "stop": 1.176,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sz159316",
+      "code6": "159316",
+      "name": "港股通创新药ETF易方达",
+      "kind": "反转",
+      "time": "13:31",
+      "trig": 1.074,
+      "entry": 1.074,
+      "target": 1.08,
+      "stop": 1.07,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
       "source": "live"
     },
     {
