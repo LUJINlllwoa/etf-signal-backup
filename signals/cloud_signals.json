@@ -1,27 +1,27 @@
 {
   "date": "20261210",
-  "generated_at": "2026-12-10 11:32:33",
+  "generated_at": "2026-12-10 13:32:17",
   "schema": 2,
   "source": "live",
   "market": {
     "state": "normal",
-    "pullback": false,
+    "pullback": true,
     "rebound": false,
-    "reslide": false,
-    "hsi": 0.46,
-    "hstech": 1.63,
-    "hsi_pull": -0.44,
-    "hstech_pull": -0.89,
+    "reslide": true,
+    "hsi": 0.4,
+    "hstech": 1.13,
+    "hsi_pull": -0.51,
+    "hstech_pull": -1.37,
     "pull_low": null,
-    "tag": "正常",
+    "tag": "回踩掉头",
     "stale": false
   },
   "summary": {
-    "total": 127,
-    "signal_count": 127
+    "total": 128,
+    "signal_count": 128
   },
   "lowup_count": 0,
-  "signal_count": 127,
+  "signal_count": 128,
   "lowup": [],
   "signals": [
     {
@@ -345,7 +345,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1317,7 +1317,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1516,6 +1516,24 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh513950",
+      "code6": "513950",
+      "name": "恒生红利ETF富国",
+      "kind": "下午",
+      "time": "13:01",
+      "trig": 1.183,
+      "entry": 1.183,
+      "target": 1.185,
+      "stop": 1.18,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "reached",
       "source": "live"
     },
     {
