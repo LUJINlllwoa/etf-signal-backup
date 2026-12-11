@@ -1,6 +1,6 @@
 {
   "date": "20261211",
-  "generated_at": "2026-12-11 10:02:41",
+  "generated_at": "2026-12-11 10:03:29",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,9 +8,9 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": -0.09,
+    "hsi": -0.07,
     "hstech": 0.5,
-    "hsi_pull": -0.28,
+    "hsi_pull": -0.26,
     "hstech_pull": -0.03,
     "pull_low": null,
     "tag": "正常",
@@ -57,7 +57,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -129,7 +129,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1073,8 +1073,7 @@
       "code": "sz159687",
       "name": "亚太精选ETF南方",
       "events": [
-        "首根摸尖",
-        "首根站稳"
+        "首根摸尖"
       ],
       "rt": 1.13,
       "open": 1.51,
@@ -1091,8 +1090,7 @@
       "code": "sz159985",
       "name": "豆粕ETF华夏",
       "events": [
-        "首根摸尖",
-        "首根站稳"
+        "首根摸尖"
       ],
       "rt": 0.5,
       "open": 2.212,
