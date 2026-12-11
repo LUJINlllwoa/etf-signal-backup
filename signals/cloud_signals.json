@@ -1,6 +1,6 @@
 {
   "date": "20261211",
-  "generated_at": "2026-12-11 14:33:19",
+  "generated_at": "2026-12-11 14:48:38",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,10 +8,10 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.9,
-    "hstech": 2.7,
-    "hsi_pull": -0.16,
-    "hstech_pull": -0.07,
+    "hsi": 0.86,
+    "hstech": 2.57,
+    "hsi_pull": -0.2,
+    "hstech_pull": -0.2,
     "pull_low": null,
     "tag": "正常",
     "stale": false
@@ -1191,7 +1191,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -1299,7 +1299,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -2307,6 +2307,40 @@
       "prevAmt": 244635410.6,
       "high": 2.234,
       "now": 2.223,
+      "aboveOpen": true,
+      "firstTs": "202612110931"
+    },
+    {
+      "code": "sh520650",
+      "name": "港股通互联网ETF南方",
+      "events": [
+        "首根摸尖"
+      ],
+      "rt": 2.36,
+      "open": 0.467,
+      "trigTime": "202612110931",
+      "strong": false,
+      "firstAmt": 948617.1000000001,
+      "prevAmt": 94140720.0,
+      "high": 0.479,
+      "now": 0.478,
+      "aboveOpen": true,
+      "firstTs": "202612110931"
+    },
+    {
+      "code": "sz159568",
+      "name": "港股互联网ETF博时",
+      "events": [
+        "首根摸尖"
+      ],
+      "rt": 2.14,
+      "open": 0.888,
+      "trigTime": "202612110931",
+      "strong": false,
+      "firstAmt": 1925455.2,
+      "prevAmt": 55236826.800000004,
+      "high": 0.908,
+      "now": 0.907,
       "aboveOpen": true,
       "firstTs": "202612110931"
     }
