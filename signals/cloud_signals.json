@@ -1,6 +1,6 @@
 {
   "date": "20261214",
-  "generated_at": "2026-12-14 14:32:58",
+  "generated_at": "2026-12-14 15:33:40",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": -0.24,
-    "hstech": 0.61,
-    "hsi_pull": -0.26,
-    "hstech_pull": -0.84,
+    "hsi": -0.16,
+    "hstech": 0.75,
+    "hsi_pull": -0.18,
+    "hstech_pull": -0.7,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 45,
-    "signal_count": 45
+    "total": 46,
+    "signal_count": 46
   },
   "lowup_count": 0,
-  "signal_count": 45,
+  "signal_count": 46,
   "lowup": [],
   "signals": [
     {
@@ -111,7 +111,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -165,7 +165,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -579,7 +579,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -597,7 +597,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -615,7 +615,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -669,7 +669,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -705,7 +705,25 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
+      "source": "live"
+    },
+    {
+      "code": "sh520510",
+      "code6": "520510",
+      "name": "港股通医疗ETF华夏",
+      "kind": "下午",
+      "time": "14:38",
+      "trig": 0.881,
+      "entry": 0.881,
+      "target": 0.883,
+      "stop": 0.879,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "miss",
       "source": "live"
     },
     {
