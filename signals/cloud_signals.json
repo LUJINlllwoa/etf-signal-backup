@@ -1,6 +1,6 @@
 {
   "date": "20261215",
-  "generated_at": "2026-12-15 14:32:55",
+  "generated_at": "2026-12-15 15:34:59",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.29,
-    "hstech": 0.51,
-    "hsi_pull": -0.24,
-    "hstech_pull": -0.34,
+    "hsi": 0.21,
+    "hstech": 0.26,
+    "hsi_pull": -0.32,
+    "hstech_pull": -0.59,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 119,
-    "signal_count": 119
+    "total": 120,
+    "signal_count": 120
   },
   "lowup_count": 0,
-  "signal_count": 119,
+  "signal_count": 120,
   "lowup": [],
   "signals": [
     {
@@ -237,7 +237,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -273,7 +273,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -309,7 +309,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -525,7 +525,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -903,7 +903,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -939,7 +939,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -1029,7 +1029,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -1155,7 +1155,25 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
+      "source": "live"
+    },
+    {
+      "code": "sh520840",
+      "code6": "520840",
+      "name": "港股通恒生科技ETF华安",
+      "kind": "反转",
+      "time": "14:36",
+      "trig": 0.573,
+      "entry": 0.573,
+      "target": 0.576,
+      "stop": 0.571,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
       "source": "live"
     },
     {
