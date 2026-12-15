@@ -1,6 +1,6 @@
 {
   "date": "20261215",
-  "generated_at": "2026-12-15 11:33:36",
+  "generated_at": "2026-12-15 13:32:22",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.03,
-    "hstech": -0.03,
-    "hsi_pull": -0.5,
-    "hstech_pull": -0.76,
+    "hsi": 0.1,
+    "hstech": 0.07,
+    "hsi_pull": -0.43,
+    "hstech_pull": -0.66,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 104,
-    "signal_count": 104
+    "total": 108,
+    "signal_count": 108
   },
   "lowup_count": 0,
-  "signal_count": 104,
+  "signal_count": 108,
   "lowup": [],
   "signals": [
     {
@@ -687,7 +687,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -723,7 +723,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -921,7 +921,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -957,7 +957,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -975,7 +975,79 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
+      "status": "reached",
+      "source": "live"
+    },
+    {
+      "code": "sh513190",
+      "code6": "513190",
+      "name": "港股通金融ETF华夏",
+      "kind": "下午",
+      "time": "13:01",
+      "trig": 1.752,
+      "entry": 1.752,
+      "target": 1.756,
+      "stop": 1.748,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159502",
+      "code6": "159502",
+      "name": "",
+      "kind": "美股",
+      "time": "13:07",
+      "trig": 1.579,
+      "entry": 1.579,
+      "target": 1.584,
+      "stop": 1.575,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "reached",
+      "source": "live"
+    },
+    {
+      "code": "sh513660",
+      "code6": "513660",
+      "name": "恒生ETF华夏",
+      "kind": "反转",
+      "time": "13:09",
+      "trig": 1.307,
+      "entry": 1.307,
+      "target": 1.315,
+      "stop": 1.302,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
       "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sz159323",
+      "code6": "159323",
+      "name": "港股通汽车ETF华夏",
+      "kind": "下午",
+      "time": "13:23",
+      "trig": 0.793,
+      "entry": 0.793,
+      "target": 0.795,
+      "stop": 0.791,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
       "source": "live"
     },
     {
