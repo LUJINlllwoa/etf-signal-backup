@@ -1,6 +1,6 @@
 {
   "date": "20261216",
-  "generated_at": "2026-12-16 14:34:02",
+  "generated_at": "2026-12-16 15:35:28",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,10 +8,10 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.75,
-    "hstech": 0.28,
-    "hsi_pull": -0.15,
-    "hstech_pull": -0.37,
+    "hsi": 0.65,
+    "hstech": 0.1,
+    "hsi_pull": -0.25,
+    "hstech_pull": -0.55,
     "pull_low": null,
     "tag": "正常",
     "stale": false
