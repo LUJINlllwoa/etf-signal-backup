@@ -1,6 +1,6 @@
 {
   "date": "20261216",
-  "generated_at": "2026-12-16 13:32:18",
+  "generated_at": "2026-12-16 14:34:02",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.8,
-    "hstech": 0.36,
-    "hsi_pull": -0.1,
-    "hstech_pull": -0.3,
+    "hsi": 0.75,
+    "hstech": 0.28,
+    "hsi_pull": -0.15,
+    "hstech_pull": -0.37,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 51,
-    "signal_count": 51
+    "total": 53,
+    "signal_count": 53
   },
   "lowup_count": 0,
-  "signal_count": 51,
+  "signal_count": 53,
   "lowup": [],
   "signals": [
     {
@@ -543,7 +543,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -579,7 +579,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -597,7 +597,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -651,7 +651,43 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159636",
+      "code6": "159636",
+      "name": "港股通科技30ETF工银",
+      "kind": "下午",
+      "time": "13:37",
+      "trig": 0.415,
+      "entry": 0.415,
+      "target": 0.416,
+      "stop": 0.414,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh513330",
+      "code6": "513330",
+      "name": "恒生互联网ETF华夏",
+      "kind": "下午",
+      "time": "13:37",
+      "trig": 0.289,
+      "entry": 0.289,
+      "target": 0.29,
+      "stop": 0.288,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
       "source": "live"
     },
     {
