@@ -1,19 +1,19 @@
 {
   "date": "20261218",
-  "generated_at": "2026-12-18 11:32:51",
+  "generated_at": "2026-12-18 13:33:15",
   "schema": 2,
   "source": "live",
   "market": {
-    "state": "normal",
+    "state": "weak",
     "pullback": true,
     "rebound": false,
-    "reslide": false,
-    "hsi": 0.08,
-    "hstech": -0.72,
-    "hsi_pull": -0.6,
-    "hstech_pull": -1.6,
+    "reslide": true,
+    "hsi": -0.27,
+    "hstech": -1.23,
+    "hsi_pull": -0.95,
+    "hstech_pull": -2.11,
     "pull_low": null,
-    "tag": "回落段",
+    "tag": "回踩掉头",
     "stale": false
   },
   "summary": {
@@ -615,7 +615,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -633,7 +633,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -885,7 +885,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -903,7 +903,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -921,7 +921,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -939,7 +939,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
@@ -957,7 +957,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
       "source": "live"
     },
     {
