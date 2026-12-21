@@ -1,6 +1,6 @@
 {
   "date": "20261221",
-  "generated_at": "2026-12-21 11:32:47",
+  "generated_at": "2026-12-21 13:32:22",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.75,
-    "hstech": 2.31,
-    "hsi_pull": -0.18,
-    "hstech_pull": -0.11,
+    "hsi": 0.55,
+    "hstech": 1.92,
+    "hsi_pull": -0.38,
+    "hstech_pull": -0.52,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 75,
-    "signal_count": 75
+    "total": 76,
+    "signal_count": 76
   },
   "lowup_count": 0,
-  "signal_count": 75,
+  "signal_count": 76,
   "lowup": [],
   "signals": [
     {
@@ -759,7 +759,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "reached",
       "source": "live"
     },
     {
@@ -916,6 +916,24 @@
       "entry": 1.151,
       "target": 1.158,
       "stop": 1.146,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "holding",
+      "source": "live"
+    },
+    {
+      "code": "sh513240",
+      "code6": "513240",
+      "name": "港股通信息技术ETF华安",
+      "kind": "下午",
+      "time": "13:32",
+      "trig": 0.753,
+      "entry": 0.753,
+      "target": 0.755,
+      "stop": 0.751,
       "high": null,
       "close": null,
       "hi_pct": null,
