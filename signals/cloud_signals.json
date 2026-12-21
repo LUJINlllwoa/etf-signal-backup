@@ -1,6 +1,6 @@
 {
   "date": "20261221",
-  "generated_at": "2026-12-21 13:32:22",
+  "generated_at": "2026-12-21 14:33:13",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.55,
-    "hstech": 1.92,
-    "hsi_pull": -0.38,
-    "hstech_pull": -0.52,
+    "hsi": 0.75,
+    "hstech": 2.03,
+    "hsi_pull": -0.18,
+    "hstech_pull": -0.4,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 76,
-    "signal_count": 76
+    "total": 77,
+    "signal_count": 77
   },
   "lowup_count": 0,
-  "signal_count": 76,
+  "signal_count": 77,
   "lowup": [],
   "signals": [
     {
@@ -939,7 +939,25 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sh513060",
+      "code6": "513060",
+      "name": "恒生医疗ETF博时",
+      "kind": "二次探底",
+      "time": "13:46",
+      "trig": 0.551,
+      "entry": 0.551,
+      "target": 0.555,
+      "stop": 0.549,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "stopped",
       "source": "live"
     },
     {
