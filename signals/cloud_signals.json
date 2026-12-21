@@ -1,6 +1,6 @@
 {
   "date": "20261221",
-  "generated_at": "2026-12-21 14:33:13",
+  "generated_at": "2026-12-21 15:34:15",
   "schema": 2,
   "source": "live",
   "market": {
@@ -8,20 +8,20 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": 0.75,
-    "hstech": 2.03,
-    "hsi_pull": -0.18,
-    "hstech_pull": -0.4,
+    "hsi": 0.76,
+    "hstech": 2.06,
+    "hsi_pull": -0.16,
+    "hstech_pull": -0.37,
     "pull_low": null,
     "tag": "正常",
     "stale": false
   },
   "summary": {
-    "total": 77,
-    "signal_count": 77
+    "total": 78,
+    "signal_count": 78
   },
   "lowup_count": 0,
-  "signal_count": 77,
+  "signal_count": 78,
   "lowup": [],
   "signals": [
     {
@@ -921,7 +921,7 @@
       "hi_pct": null,
       "cl_pct": null,
       "dip_pct": null,
-      "status": "holding",
+      "status": "miss",
       "source": "live"
     },
     {
@@ -958,6 +958,24 @@
       "cl_pct": null,
       "dip_pct": null,
       "status": "stopped",
+      "source": "live"
+    },
+    {
+      "code": "sz159518",
+      "code6": "159518",
+      "name": "",
+      "kind": "美股",
+      "time": "14:49",
+      "trig": 1.081,
+      "entry": 1.081,
+      "target": 1.084,
+      "stop": 1.078,
+      "high": null,
+      "close": null,
+      "hi_pct": null,
+      "cl_pct": null,
+      "dip_pct": null,
+      "status": "miss",
       "source": "live"
     },
     {
