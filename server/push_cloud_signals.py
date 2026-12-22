@@ -8,8 +8,10 @@
   1. 收盘绩效 today_perf_<date>.json（带触发后最高/收盘/达标状态）——收盘后用；
   2. 盘中兜底：signal_state.json 的 position（当日已推送持仓）+ day_signals.json 台账补全，
      绩效字段留空，不估算、不 0 填充。
-大盘状态取自 signal_state.json 的 market 段（state/pullback/rebound/hsi/hstech/...），
-并算好前端可直接展示的 tag（暴跌/反弹启动/弱市/回落段/正常）。
+大盘状态优先取自 signal_state.json 的 market 段（state/pullback/rebound/hsi/hstech/...）；
+状态尚未刷成今日时，指数数值回退腾讯实时快照取值（对今日开盘口径），不再置空，
+避免开盘首轮云端大盘显示「—」；实时也取不到才置空并标陈旧。
+tag（暴跌/反弹启动/弱市/回落段/正常）由后端状态算好。
 
 用法：
   python3 push_cloud_signals.py            # 默认今天
@@ -17,6 +19,26 @@
 无变化则不产生提交。
 """
 import json, os, sys, subprocess, datetime
+
+try:
+    import trend_push as _tp
+    _US_CODES = _tp.US_CODES
+except Exception:
+    _US_CODES = set()
+
+try:
+    import sector_pref as _sp
+except Exception:
+    _sp = None
+
+
+def _tag(name, scenario="diverge"):
+    """给信号条目补板块 / 档位 / 板块标签；离线分层，不改触发闸门。"""
+    if _sp is None:
+        return "", 2, ""
+    sec = _sp.sector(name or "")
+    tier = _sp.tier(sec, scenario)
+    return sec, tier, _sp.SECTOR_LABEL.get(sec, sec)
 
 BT = '/home/user/.doubao/agent_mode/workspace/bt_data'
 REPO = '/home/user/.doubao/agent_mode/workspace/gh_backup_repo'
@@ -59,6 +81,8 @@ def market_tag(mk):
         return '正常'
     if mk.get('state') == 'crash':
         return '暴跌'
+    if mk.get('reslide'):
+        return '回踩掉头'
     if mk.get('rebound'):
         return '反弹启动'
     if mk.get('state') == 'weak':
@@ -68,26 +92,63 @@ def market_tag(mk):
     return '正常'
 
 
-def from_perf(rows, nm, m6):
+def fetch_live_index():
+    """state 尚未刷新成今日（开盘首轮/跨日残留）时，回退腾讯指数快照实时取
+    恒生指数、恒生科技涨跌幅。口径与后端一致：对今日开盘价，不按昨收。
+    取不到/旧帧（now、open 非正）返回 None，不估算、不 0 填充。"""
+    import urllib.request
+    url = 'https://qt.gtimg.cn/q=r_hkHSI,r_hkHSTECH'
+    req = urllib.request.Request(url, headers={
+        'User-Agent': 'Mozilla/5.0', 'Referer': 'https://gu.qq.com/'})
+    try:
+        raw = urllib.request.urlopen(req, timeout=8).read()
+        text = raw.decode('gbk', 'ignore')
+        out = {}
+        for line in text.split('\n'):
+            if '~' not in line:
+                continue
+            p = line.split('~')
+            if len(p) <= 5:
+                continue
+            try:
+                now, op = float(p[3]), float(p[5])
+            except Exception:
+                continue
+            if now <= 0 or op <= 0:
+                continue
+            pct = round((now / op - 1) * 100, 2)
+            if 'r_hkHSTECH' in line:
+                out['hstech'] = pct
+            elif 'r_hkHSI' in line:
+                out['hsi'] = pct
+        return out or None
+    except Exception:
+        return None
+
+
+def from_perf(rows, nm, m6, scenario="diverge"):
     out = []
     for r in rows or []:
         code6 = r.get('code') or ''
         code = m6.get(code6, code6)
+        name = r.get('name') or nm.get(code) or ''
+        sec, tier, slbl = _tag(name, scenario)
         out.append({
             'code': code, 'code6': code6,
-            'name': r.get('name') or nm.get(code) or '',
+            'name': name,
             'kind': r.get('kind', ''), 'time': r.get('time', ''),
             'trig': r.get('trig'), 'entry': r.get('trig'),
             'target': r.get('target'), 'stop': r.get('stop'),
             'high': r.get('high'), 'close': r.get('close'),
             'hi_pct': r.get('hi_pct'), 'cl_pct': r.get('cl_pct'),
             'dip_pct': r.get('dip_pct'), 'status': r.get('status', ''),
+            'sector': sec, 'tier': tier, 'sector_label': slbl,
             'source': 'perf',
         })
     return out
 
 
-def from_position(state, day_signals, nm, state_today, day_today):
+def from_position(state, day_signals, nm, state_today, day_today, scenario="diverge"):
     """盘中兜底：position 为主，day_signals 台账补全未覆盖项。
 
     仅当日台账才取用：跨日开盘后、今日尚未出信号时，昨日残留不得带入云端。
@@ -98,14 +159,17 @@ def from_position(state, day_signals, nm, state_today, day_today):
     for code, p in pos.items():
         key = code + p.get('kind', '')
         seen.add(key)
+        name = nm.get(code, '')
+        sec, tier, slbl = _tag(name, scenario)
         out.append({
             'code': code, 'code6': code6_of(code),
-            'name': nm.get(code, ''),
+            'name': name,
             'kind': p.get('kind', ''), 'time': time_of(p.get('trig_bt')),
             'trig': p.get('trig'), 'entry': p.get('entry'),
             'target': p.get('target'), 'stop': p.get('stop'),
             'high': None, 'close': None, 'hi_pct': None, 'cl_pct': None,
             'dip_pct': None, 'status': p.get('status', 'holding'),
+            'sector': sec, 'tier': tier, 'sector_label': slbl,
             'source': 'live',
         })
     for p in (day_list or []):
@@ -114,15 +178,43 @@ def from_position(state, day_signals, nm, state_today, day_today):
         if key in seen:
             continue
         seen.add(key)
+        name = nm.get(code, '')
+        sec, tier, slbl = _tag(name, scenario)
         out.append({
             'code': code, 'code6': code6_of(code),
-            'name': nm.get(code, ''),
+            'name': name,
             'kind': p.get('kind', ''), 'time': time_of(p.get('confirm_bt')),
             'trig': p.get('trig_price'), 'entry': p.get('trig_price'),
             'target': None, 'stop': None,
             'high': None, 'close': None, 'hi_pct': None, 'cl_pct': None,
             'dip_pct': None, 'status': p.get('status', 'holding'),
+            'sector': sec, 'tier': tier, 'sector_label': slbl,
             'source': 'live',
+        })
+    return out
+
+
+def from_trend(trend_doc, today, scenario="diverge"):
+    """主升浪台账（摸尖/站稳/翻红/爬坡）：只取当日，跨日残留不带入云端。"""
+    if not isinstance(trend_doc, dict):
+        return []
+    if str(trend_doc.get('date', '')).replace('-', '') != today:
+        return []
+    out = []
+    for p in trend_doc.get('signals', []) or []:
+        if p.get('code') in _US_CODES:
+            continue  # 美股 QDII 不进主升浪云端看板
+        name = p.get('name', '')
+        sec, tier, slbl = _tag(name, scenario)
+        out.append({
+            'code': p.get('code'), 'name': name,
+            'events': p.get('events', []) or [], 'rt': p.get('rt'),
+            'open': p.get('open'), 'trigTime': p.get('trigTime'),
+            'strong': bool(p.get('strong')), 'firstAmt': p.get('firstAmt'),
+            'prevAmt': p.get('prevAmt'), 'high': p.get('high'),
+            'now': p.get('trig_now'), 'aboveOpen': p.get('aboveOpen'),
+            'firstTs': p.get('firstTs', ''),
+            'sector': sec, 'tier': tier, 'sector_label': slbl,
         })
     return out
 
@@ -133,12 +225,14 @@ def main():
     lowup_f = os.path.join(BT, 'lowup_recalc.json')
     state_f = os.path.join(BT, 'signal_state.json')
     day_f = os.path.join(BT, 'day_signals.json')
+    trend_f = os.path.join(BT, 'trend_signals.json')
 
     nm, m6 = name_map()
     perf = _load_json(perf_f)
     state = _load_json(state_f, {})
     day = _load_json(day_f, {})
     day_signals = day.get('signals', []) if isinstance(day, dict) else []
+    trend_doc = _load_json(trend_f, {})
 
     # 台账日期是否为今日（兼容 2026-11-26 / 20261126 两种写法）
     def _is_today(v):
@@ -146,19 +240,43 @@ def main():
     state_today = _is_today(state.get('date')) if isinstance(state, dict) else False
     day_today = _is_today(day.get('date')) if isinstance(day, dict) else False
 
-    mk = state.get('market', {}) if isinstance(state, dict) else {}
-    market = {
-        'state': mk.get('state', 'normal'),
-        'pullback': mk.get('pullback', False),
-        'rebound': mk.get('rebound', False),
-        'hsi': mk.get('hsi'), 'hstech': mk.get('hstech'),
-        'hsi_pull': mk.get('hsi_pull'), 'hstech_pull': mk.get('hstech_pull'),
-        'pull_low': mk.get('pull_low'),
-        'tag': market_tag(mk),
-    }
+    # 大盘段：状态为今日时直接取 state.market（含状态/回落/反弹判断）；
+    # 状态尚未刷新成今日（开盘首轮/跨日残留）时，状态判断按默认 normal，
+    # 但指数数值回退实时快照取值，不再置空，避免开盘首轮云端大盘显示「—」；
+    # 实时也取不到才置空并标陈旧。
+    if state_today:
+        mk = state.get('market', {}) if isinstance(state, dict) else {}
+        market = {
+            'state': mk.get('state', 'normal'),
+            'pullback': mk.get('pullback', False),
+            'rebound': mk.get('rebound', False),
+            'reslide': mk.get('reslide', False),
+            'hsi': mk.get('hsi'), 'hstech': mk.get('hstech'),
+            'hsi_pull': mk.get('hsi_pull'), 'hstech_pull': mk.get('hstech_pull'),
+            'pull_low': mk.get('pull_low'),
+            'tag': market_tag(mk),
+            'stale': False,
+        }
+    else:
+        live = fetch_live_index()
+        market = {
+            'state': 'normal', 'pullback': False, 'rebound': False,
+            'hsi': (live or {}).get('hsi'), 'hstech': (live or {}).get('hstech'),
+            'hsi_pull': None, 'hstech_pull': None,
+            'pull_low': None, 'tag': '正常',
+            'stale': live is None,
+        }
+
+    # 情景分档（分化/普跌/普涨）：用于板块分层排序与卡片标注，不改触发闸门
+    if _sp is not None:
+        scenario = _sp.judge_scenario(market)
+        scenario_label = _sp.SCENARIO_LABEL.get(scenario, '情景未定')
+    else:
+        scenario, scenario_label = 'unknown', '情景未定'
+    trend_rows = from_trend(trend_doc, date, scenario)
 
     if perf and perf.get('rows'):
-        signals = from_perf(perf['rows'], nm, m6)
+        signals = from_perf(perf['rows'], nm, m6, scenario)
         summary = perf.get('summary', {})
         source = 'perf'
         # 低开高走为收盘回算归档，仅收盘绩效阶段带出；盘中 live 不沿用历史残留
@@ -167,22 +285,29 @@ def main():
             raw = _load_json(lowup_f, [])
             lowup = raw if isinstance(raw, list) else raw.get('rows', raw.get('records', []))
     else:
-        signals = from_position(state, day_signals, nm, state_today, day_today)
+        signals = from_position(state, day_signals, nm, state_today, day_today, scenario)
         summary = {'total': len(signals), 'signal_count': len(signals)}
         source = 'live'
         lowup = []
+
+    # 分层排序：档位 1 优先 → 4 压后；同档保持原台账顺序（稳定排序）
+    signals.sort(key=lambda r: (r.get('tier', 2),))
+    trend_rows.sort(key=lambda r: (r.get('tier', 2),))
 
     cloud = {
         'date': date,
         'generated_at': datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
         'schema': 2,
         'source': source,
+        'scenario': scenario,
+        'scenario_label': scenario_label,
         'market': market,
         'summary': summary,
         'lowup_count': len(lowup),
         'signal_count': len(signals),
         'lowup': lowup,
         'signals': signals,
+        'trend': trend_rows,
     }
 
     os.makedirs(OUT_DIR, exist_ok=True)
