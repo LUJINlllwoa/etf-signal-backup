@@ -1,6 +1,6 @@
 {
   "date": "20261223",
-  "generated_at": "2026-12-23 15:33:09",
+  "generated_at": "2026-12-23 16:23:06",
   "schema": 2,
   "source": "live",
   "scenario": "broad_up",
@@ -1704,6 +1704,7 @@
       "now": 0.286,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1725,6 +1726,7 @@
       "now": 0.752,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1745,6 +1747,7 @@
       "now": 0.665,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1765,6 +1768,7 @@
       "now": 0.599,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1786,6 +1790,7 @@
       "now": 0.467,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1807,6 +1812,7 @@
       "now": 0.486,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1828,6 +1834,7 @@
       "now": 1.833,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "金融地产",
       "tier": 2,
       "sector_label": "金融"
@@ -1848,6 +1855,7 @@
       "now": 1.145,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "红利价值",
       "tier": 2,
       "sector_label": "红利"
@@ -1869,6 +1877,7 @@
       "now": 0.798,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "宽基/其他",
       "tier": 2,
       "sector_label": "宽基"
@@ -1890,6 +1899,7 @@
       "now": 0.818,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "宽基/其他",
       "tier": 2,
       "sector_label": "宽基"
@@ -1910,6 +1920,7 @@
       "now": 0.471,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1931,6 +1942,7 @@
       "now": 0.296,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1951,6 +1963,7 @@
       "now": 0.472,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -1971,6 +1984,7 @@
       "now": 0.953,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "红利价值",
       "tier": 2,
       "sector_label": "红利"
@@ -1991,6 +2005,7 @@
       "now": 1.185,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "红利价值",
       "tier": 2,
       "sector_label": "红利"
@@ -2011,6 +2026,7 @@
       "now": 0.641,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "科技互联网",
       "tier": 2,
       "sector_label": "科技"
@@ -2031,6 +2047,7 @@
       "now": 0.582,
       "aboveOpen": false,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "宽基/其他",
       "tier": 2,
       "sector_label": "宽基"
@@ -2051,6 +2068,7 @@
       "now": 1.9,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "宽基/其他",
       "tier": 2,
       "sector_label": "宽基"
@@ -2071,6 +2089,7 @@
       "now": 1.413,
       "aboveOpen": true,
       "firstTs": "202612230931",
+      "stoodOptimal": false,
       "sector": "医药",
       "tier": 2,
       "sector_label": "医药"
