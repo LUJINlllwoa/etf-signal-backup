@@ -1,6 +1,6 @@
 {
   "date": "20261228",
-  "generated_at": "2026-12-28 11:32:31",
+  "generated_at": "2026-12-28 13:32:32",
   "schema": 2,
   "source": "live",
   "scenario": "broad_down",
@@ -8,14 +8,14 @@
   "market": {
     "state": "weak",
     "pullback": true,
-    "rebound": true,
-    "reslide": true,
-    "hsi": -0.88,
-    "hstech": -2.04,
-    "hsi_pull": -1.01,
-    "hstech_pull": -2.04,
+    "rebound": false,
+    "reslide": false,
+    "hsi": -0.81,
+    "hstech": -2.37,
+    "hsi_pull": -0.94,
+    "hstech_pull": -2.37,
     "pull_low": null,
-    "tag": "回踩掉头",
+    "tag": "弱市",
     "stale": false
   },
   "auction": {
