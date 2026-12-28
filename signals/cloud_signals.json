@@ -1,6 +1,6 @@
 {
   "date": "20261228",
-  "generated_at": "2026-12-28 14:34:14",
+  "generated_at": "2026-12-28 15:33:16",
   "schema": 2,
   "source": "live",
   "scenario": "broad_down",
@@ -10,10 +10,10 @@
     "pullback": true,
     "rebound": false,
     "reslide": false,
-    "hsi": -1.01,
-    "hstech": -2.84,
-    "hsi_pull": -1.14,
-    "hstech_pull": -2.84,
+    "hsi": -0.96,
+    "hstech": -2.74,
+    "hsi_pull": -1.1,
+    "hstech_pull": -2.74,
     "pull_low": null,
     "tag": "弱市",
     "stale": false
