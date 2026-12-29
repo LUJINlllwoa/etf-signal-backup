@@ -1,6 +1,6 @@
 {
   "date": "20261229",
-  "generated_at": "2026-12-29 09:42:21",
+  "generated_at": "2026-12-29 09:43:27",
   "schema": 2,
   "source": "live",
   "scenario": "broad_up",
@@ -10,10 +10,10 @@
     "pullback": false,
     "rebound": false,
     "reslide": false,
-    "hsi": -0.03,
-    "hstech": 0.1,
-    "hsi_pull": -0.21,
-    "hstech_pull": -0.42,
+    "hsi": -0.07,
+    "hstech": 0.03,
+    "hsi_pull": -0.25,
+    "hstech_pull": -0.49,
     "pull_low": null,
     "tag": "正常",
     "stale": false
@@ -940,5 +940,101 @@
       "sector_label": "科技"
     }
   ],
-  "double": null
+  "double": {
+    "date": "20261229",
+    "stats": {
+      "n": 8,
+      "lo_rate": 0.0,
+      "hi_rate": 0.0,
+      "hit05": 0.0,
+      "hit65": 0.0,
+      "avg_max": 0.12,
+      "zero_rate": 37.5,
+      "trap_rate": 0.0,
+      "avg_close": 0.07
+    },
+    "rows": [
+      {
+        "code": "sh513360",
+        "name": "教育ETF博时",
+        "time": "09:36",
+        "price": 0.391,
+        "max": 0.2557544757033181,
+        "min": 0.0,
+        "close": 0.2557544757033181,
+        "tag": "小赚"
+      },
+      {
+        "code": "sz159318",
+        "name": "恒指港股通ETF银华",
+        "time": "09:36",
+        "price": 1.173,
+        "max": 0.17050298380221207,
+        "min": 0.0,
+        "close": 0.0,
+        "tag": "小赚"
+      },
+      {
+        "code": "sz159980",
+        "name": "有色ETF大成",
+        "time": "09:36",
+        "price": 1.823,
+        "max": 0.1645639056500281,
+        "min": 0.0,
+        "close": 0.054854635216683434,
+        "tag": "小赚"
+      },
+      {
+        "code": "sz159126",
+        "name": "港股通50ETF南方",
+        "time": "09:37",
+        "price": 0.836,
+        "max": 0.11961722488038617,
+        "min": 0.0,
+        "close": 0.11961722488038617,
+        "tag": "小赚"
+      },
+      {
+        "code": "sh520870",
+        "name": "巴西ETF易方达",
+        "time": "09:37",
+        "price": 0.93,
+        "max": 0.10752688172042113,
+        "min": 0.0,
+        "close": 0.10752688172042113,
+        "tag": "小赚"
+      },
+      {
+        "code": "sh513310",
+        "name": "中韩半导体ETF华泰柏瑞",
+        "time": "09:38",
+        "price": 3.452,
+        "max": 0.08690614136732666,
+        "min": -0.028968713789101486,
+        "close": -0.028968713789101486,
+        "tag": "无空间"
+      },
+      {
+        "code": "sz159502",
+        "name": "标普生物科技ETF嘉实",
+        "time": "09:38",
+        "price": 1.583,
+        "max": 0.06317119393557391,
+        "min": 0.0,
+        "close": 0.06317119393557391,
+        "tag": "无空间"
+      },
+      {
+        "code": "sh513900",
+        "name": "港股通100ETF华安",
+        "time": "09:37",
+        "price": 0.862,
+        "max": 0.0,
+        "min": 0.0,
+        "close": 0.0,
+        "tag": "无空间"
+      }
+    ],
+    "live": true
+  }
 }
